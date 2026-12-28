@@ -1,0 +1,35 @@
+.asset_rendering-area_w {
+  display: flex;
+}
+
+.asset {
+  padding: 10px;
+}
+
+.asset-grp {
+  display: grid;
+  grid-template-columns: repeat(3, 70px);
+  gap: 16px;
+  /* justify-content: center; */
+}
+.asset-header {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--secondary);
+}
+.asset-image_asset-name_w {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border: 1px solid #1f222b;
+  border-radius: 8px;
+  padding: 5px;
+}
+.asset-image {
+  height: 60px;
+}
+.asset-name {
+  font-size: x-small;
+  color: #a8acb8;
+}

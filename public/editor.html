@@ -1,11 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editor</title>
+  </head>
+  <body>
+    <div>top bar</div>
+    <div
+      class="asset_rendering-area_w_timeline_w_properties-sidebar_w vertical-adjustable-component"
+    >
+      <div
+        class="asset_rendering-area_w_timeline_w vertical-pane horizontal-adjustable-component"
+      >
+        <div class="asset_rendering-area_w horizontal-pane">
+          <div class="asset">
+            <div class="twoD-assets">
+              <div class="asset-header">2D assets</div>
+              <div class="asset-grp">
+                <div class="asset-image_asset-name_w" asset="circle">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/circle.png"
+                    alt="circle"
+                  />
+                  <div class="asset-name">Circle</div>
+                </div>
+                <div class="asset-image_asset-name_w" asset="plane">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/plane.png"
+                    alt="Plane"
+                  />
+                  <div class="asset-name">Plane</div>
+                </div>
 
-</body>
+                <div class="asset-image_asset-name_w" asset="ring">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/ring.png"
+                    alt="Ring"
+                  />
+                  <div class="asset-name">Ring</div>
+                </div>
+
+                <div class="asset-image_asset-name_w" asset="triangle">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/triangle.png"
+                    alt="Triangle"
+                  />
+                  <div class="asset-name">Triangle</div>
+                </div>
+
+                <div class="asset-image_asset-name_w" asset="line">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/line.png"
+                    alt="Line"
+                  />
+                  <div class="asset-name">Line</div>
+                </div>
+              </div>
+            </div>
+            <div class="threeD-assets">
+              <div class="asset-header">3D assets</div>
+              <div class="asset-grp">
+                <!-- Basic primitives -->
+                <div class="asset-image_asset-name_w" asset="cube">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/cube.png"
+                    alt="Cube"
+                  />
+                  <div class="asset-name">Cube</div>
+                </div>
+
+                <div class="asset-image_asset-name_w" asset="sphere">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/sphere.png"
+                    alt="Sphere"
+                  />
+                  <div class="asset-name">Sphere</div>
+                </div>
+
+                <div class="asset-image_asset-name_w" asset="cylinder">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/cylinder.png"
+                    alt="Cylinder"
+                  />
+                  <div class="asset-name">Cylinder</div>
+                </div>
+
+                <div class="asset-image_asset-name_w" asset="cone">
+                  <img
+                    class="asset-image"
+                    src="./assets/Elements/cone.png"
+                    alt="Cone"
+                  />
+                  <div class="asset-name">Cone</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rendering-area">
+            <canvas></canvas>
+          </div>
+        </div>
+        <div class="timeline horizontal-pane">timeline</div>
+      </div>
+      <div class="properties-sidebar vertical-pane">right sidebar</div>
+    </div>
+  </body>
 </html>

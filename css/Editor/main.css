@@ -1,0 +1,61 @@
+:root{
+  --bg-color:#111318;
+  --primary:#e4e7ec;
+  --secondary: #a1a7b3;
+  --muted: #626977;
+  --placeholder: #777f8c;
+  --active: #a5a6ff;
+}
+
+@import "./asset.css";
+@import "./propertiesSidebar.css";
+@import "./renderingArea.css";
+@import "./timeline.css";
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html body {
+  height: 100vh;
+  font-family: "inter";
+  color: #e4e7ec;
+  background-color: #a1a7b3;
+}
+.primary-text {
+  color: #e4e7ec;
+}
+
+.secondary-text {
+  color: #a1a7b3;
+}
+.muted {
+  color: #626977;
+}
+.placeholder {
+  color: #777f8c;
+}
+.active {
+  color: #a5a6ff;
+}
+.horizontal-adjustable-component {
+  display: flex;
+  flex-direction: column;
+}
+.vertical-adjustable-component {
+  display: flex;
+  height: 100%;
+}
+.vertical-adjustable-component:first-child{
+  background-color: blue;
+}
+.vertical-pane {
+  flex: 1;
+  background-color:var(--bg-color)
+}
+.horizontal-pane{
+  background-color:var(--bg-color)
+
+}
