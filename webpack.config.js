@@ -37,13 +37,14 @@ module.exports = {
     new HtmlWebpackPlugin({
       template: "./public/editor.html",
       filename: "editor.html",
-      chunks: ["editor"],
+      chunks: ["editor", "app"],
     }),
     new CopyWebpackPlugin({
-    patterns: [
-        { from: "public/assets", to: "assets" }
-    ]
-})
+      patterns: [
+        { from: "public/assets", to: "assets" },
+        { from: "public/shaders", to: "shaders" },
+      ],
+    }),
   ],
   entry: {
     app: "./src/main.ts",

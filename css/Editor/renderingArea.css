@@ -1,0 +1,19 @@
+canvas {
+}
+
+.rendering-area {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.rendering-area canvas {
+  display: block;
+  /* flex-shrink: 0; */
+}

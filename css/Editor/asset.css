@@ -1,5 +1,8 @@
 .asset_rendering-area_w {
+  flex: 1;
   display: flex;
+  background-color: var(--bg-color);
+  margin-left: 5px;
 }
 
 .asset {
@@ -23,7 +26,7 @@
   justify-content: center;
   flex-direction: column;
   border: 1px solid #1f222b;
-  border-radius: 8px;
+
   padding: 5px;
 }
 .asset-image {
